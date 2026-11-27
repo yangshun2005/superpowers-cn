@@ -1,10 +1,10 @@
 > **[中文化] superpowers**
 >
 > 此项目是 [obra/superpowers](https://github.com/obra/superpowers) 的中文翻译版本。
-> - 原项目 Stars: 307936
+> - 原项目 Stars: 327987
 > - 主语言: Shell
 > - 许可证: MIT
-> - 翻译日期: 2026-10-29
+> - 翻译日期: 2026-11-27
 > - 原始 README: [README_en.md](README_en.md)
 >
 > 说明：下方 README 正文为**原项目文档的中文翻译**，力求忠于原文；本页顶部的「中文快速上手」为**面向中文用户的补充导读**（非原文内容），目的是让你不用读完整篇 README 就能先把项目跑起来。
